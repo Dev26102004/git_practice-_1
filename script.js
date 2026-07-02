@@ -31,3 +31,4 @@ form.addEventListener("submit", function(event){
     message.style.color = "green";
     message.textContent = "Login Successful!";
 });
+console.log("Signup page loaded");
